@@ -1,0 +1,51 @@
+/*===== Reset ===== */
+* { box-sizing: border-box; margin: 0; padding: 0;}
+body {line-height: 1.6;}
+.nav-bar {
+    background-color: #000;
+    display: flex;
+
+}
+.nav-links {
+    display: flex;
+    color: #fff;
+    gap: 10px;
+    list-style-type: none;
+}
+
+/*===== Colors =====*/
+.bg-dark { background-color: hotpink;}
+.bg-light { background-color:gold;}
+.bg-white { background-color:#fff ;}
+.text-white {color: #fff;}
+.text-gray {color: #555;}
+.text-black {color: #000;}
+
+/*===== Spacing =====*/
+.m-o {margin: 0;}
+.m-2 {margin: 0;}
+.m-3 {margin-bottom: 15px ;}
+.m-1 {margin: 4px;}
+.p-0{padding: 0;}
+.p-2{padding: 8px;}
+.p-3{padding: 15px;}
+.pb-1{padding-bottom: 4px;}
+
+/*===== text =====*/
+.text-center{text-align: center;}
+.text-left{text-align: left;}
+.text-bold{font-weight: bold;}
+.text-sm{font-size: 0.875rem;}
+.text-md{font-size: 1rem;}
+.text-lg{font-size: 1.25rem;}
+.text-xl{font-size: 1.5rem;}
+.font-sans{font-family: Arial, Helvetica, sans-serif;}
+
+/*===== Border ======*/
+.border-b{border-bottom: 2px solid#fff;}
+
+/*===== Lists =====*/
+.list{list-style: disc inside;}
+    
+
+
